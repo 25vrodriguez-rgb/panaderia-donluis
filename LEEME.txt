@@ -1,0 +1,14 @@
+PROYECTO PANADERÍA DON LUIS
+Organización inspirada en el ZIP Grupo 5:
+- index.html: presentación del comercio y enlaces a las secciones.
+- panificados.html: sección de panificados.
+- confiteria.html: sección de confitería.
+- cafeteria.html: sección de cafetería.
+- style.css: estilos generales y galería.
+- script.js: función JavaScript de bienvenida.
+- imagenes/: imágenes locales usadas por las páginas.
+- vista_previa.png: imagen de referencia del diseño.
+
+Abrir index.html para comenzar.
+Las imágenes incluidas son ilustrativas, no fotografías reales del negocio.
+Dirección utilizada: Av. 9 de Julio 5904, Villa Ballester.
